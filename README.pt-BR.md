@@ -4,7 +4,6 @@
 
 **Rastreador de satélites em tempo real, open-source e auto-hospedável** — globo 3D, mapa 2D, órbitas, ground track, previsão de passagens e API REST.
 
-[![CI](https://github.com/RegulusAnon/orbitrack/actions/workflows/ci.yml/badge.svg)](https://github.com/RegulusAnon/orbitrack/actions/workflows/ci.yml)
 [![Licença: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB)
 ![Node](https://img.shields.io/badge/node-22-339933)
