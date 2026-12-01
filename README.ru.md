@@ -4,7 +4,6 @@
 
 **Открытое самостоятельно размещаемое приложение для отслеживания спутников в реальном времени** — 3D-глобус, 2D-карта, орбиты, наземные трассы, прогноз пролётов и REST API.
 
-[![CI](https://github.com/RegulusAnon/orbitrack/actions/workflows/ci.yml/badge.svg)](https://github.com/RegulusAnon/orbitrack/actions/workflows/ci.yml)
 [![Лицензия: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB)
 ![Node](https://img.shields.io/badge/node-22-339933)
