@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+ui-dist/
+/dist/
+/build/
+*.spec
+!.github/
+*.log

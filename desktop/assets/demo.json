@@ -1,0 +1,165 @@
+[
+  {
+    "id": 25544,
+    "name": "ISS (ZARYA) — HISTORICAL 2019",
+    "source": "Published 2019 ISS sample (historical)",
+    "format": "tle",
+    "line1": "1 25544U 98067A   19156.50900463  .00003075  00000-0  59442-4 0  9992",
+    "line2": "2 25544  51.6433  59.2583 0008217  16.4489 347.6017 15.51174618173442",
+    "epoch": "2019-06-05T12:12:58Z",
+    "groups": [
+      "demo"
+    ],
+    "operator": "International partnership"
+  },
+  {
+    "id": 990000001,
+    "name": "DEMO LEO · orbital inclinada",
+    "format": "omm",
+    "source": "SYNTHETIC DEMO — NOT REAL",
+    "groups": [
+      "demo"
+    ],
+    "operator": "Illustrative orbit (not an operator)",
+    "epoch": "2026-11-30T00:00:00.000000",
+    "elements": {
+      "OBJECT_NAME": "DEMO LEO · orbital inclinada",
+      "OBJECT_ID": "",
+      "EPOCH": "2026-11-30T00:00:00.000000",
+      "MEAN_MOTION": 15.35,
+      "ECCENTRICITY": 0.0005,
+      "INCLINATION": 51.6,
+      "RA_OF_ASC_NODE": 30.1,
+      "ARG_OF_PERICENTER": 17.7,
+      "MEAN_ANOMALY": 100.5,
+      "EPHEMERIS_TYPE": 0,
+      "CLASSIFICATION_TYPE": "U",
+      "NORAD_CAT_ID": 990000001,
+      "ELEMENT_SET_NO": 1,
+      "REV_AT_EPOCH": 1,
+      "BSTAR": 4e-05,
+      "MEAN_MOTION_DOT": 0.0,
+      "MEAN_MOTION_DDOT": 0.0
+    }
+  },
+  {
+    "id": 990000002,
+    "name": "DEMO POLAR · órbita quase polar",
+    "format": "omm",
+    "source": "SYNTHETIC DEMO — NOT REAL",
+    "groups": [
+      "demo"
+    ],
+    "operator": "Illustrative orbit (not an operator)",
+    "epoch": "2026-11-30T00:00:00.000000",
+    "elements": {
+      "OBJECT_NAME": "DEMO POLAR · órbita quase polar",
+      "OBJECT_ID": "",
+      "EPOCH": "2026-11-30T00:00:00.000000",
+      "MEAN_MOTION": 14.16,
+      "ECCENTRICITY": 0.001,
+      "INCLINATION": 98.7,
+      "RA_OF_ASC_NODE": 171.2,
+      "ARG_OF_PERICENTER": 83.1,
+      "MEAN_ANOMALY": 33.3,
+      "EPHEMERIS_TYPE": 0,
+      "CLASSIFICATION_TYPE": "U",
+      "NORAD_CAT_ID": 990000002,
+      "ELEMENT_SET_NO": 1,
+      "REV_AT_EPOCH": 1,
+      "BSTAR": 2e-05,
+      "MEAN_MOTION_DOT": 0.0,
+      "MEAN_MOTION_DDOT": 0.0
+    }
+  },
+  {
+    "id": 990000003,
+    "name": "DEMO GPS · órbita média",
+    "format": "omm",
+    "source": "SYNTHETIC DEMO — NOT REAL",
+    "groups": [
+      "demo"
+    ],
+    "operator": "Illustrative orbit (not an operator)",
+    "epoch": "2026-11-30T00:00:00.000000",
+    "elements": {
+      "OBJECT_NAME": "DEMO GPS · órbita média",
+      "OBJECT_ID": "",
+      "EPOCH": "2026-11-30T00:00:00.000000",
+      "MEAN_MOTION": 2.0056,
+      "ECCENTRICITY": 0.004,
+      "INCLINATION": 55.0,
+      "RA_OF_ASC_NODE": 28.0,
+      "ARG_OF_PERICENTER": 45.1,
+      "MEAN_ANOMALY": 72.2,
+      "EPHEMERIS_TYPE": 0,
+      "CLASSIFICATION_TYPE": "U",
+      "NORAD_CAT_ID": 990000003,
+      "ELEMENT_SET_NO": 1,
+      "REV_AT_EPOCH": 1,
+      "BSTAR": 0.0,
+      "MEAN_MOTION_DOT": 0.0,
+      "MEAN_MOTION_DDOT": 0.0
+    }
+  },
+  {
+    "id": 990000004,
+    "name": "DEMO GEO · geoestacionário",
+    "format": "omm",
+    "source": "SYNTHETIC DEMO — NOT REAL",
+    "groups": [
+      "demo"
+    ],
+    "operator": "Illustrative orbit (not an operator)",
+    "epoch": "2026-11-30T00:00:00.000000",
+    "elements": {
+      "OBJECT_NAME": "DEMO GEO · geoestacionário",
+      "OBJECT_ID": "",
+      "EPOCH": "2026-11-30T00:00:00.000000",
+      "MEAN_MOTION": 1.00273,
+      "ECCENTRICITY": 0.0002,
+      "INCLINATION": 0.05,
+      "RA_OF_ASC_NODE": 199.0,
+      "ARG_OF_PERICENTER": 5.0,
+      "MEAN_ANOMALY": 101.1,
+      "EPHEMERIS_TYPE": 0,
+      "CLASSIFICATION_TYPE": "U",
+      "NORAD_CAT_ID": 990000004,
+      "ELEMENT_SET_NO": 1,
+      "REV_AT_EPOCH": 1,
+      "BSTAR": 0.0,
+      "MEAN_MOTION_DOT": 0.0,
+      "MEAN_MOTION_DDOT": 0.0
+    }
+  },
+  {
+    "id": 990000005,
+    "name": "DEMO ELÍPTICO · órbita excêntrica",
+    "format": "omm",
+    "source": "SYNTHETIC DEMO — NOT REAL",
+    "groups": [
+      "demo"
+    ],
+    "operator": "Illustrative orbit (not an operator)",
+    "epoch": "2026-11-30T00:00:00.000000",
+    "elements": {
+      "OBJECT_NAME": "DEMO ELÍPTICO · órbita excêntrica",
+      "OBJECT_ID": "",
+      "EPOCH": "2026-11-30T00:00:00.000000",
+      "MEAN_MOTION": 2.05,
+      "ECCENTRICITY": 0.62,
+      "INCLINATION": 63.4,
+      "RA_OF_ASC_NODE": 310.0,
+      "ARG_OF_PERICENTER": 270.0,
+      "MEAN_ANOMALY": 15.0,
+      "EPHEMERIS_TYPE": 0,
+      "CLASSIFICATION_TYPE": "U",
+      "NORAD_CAT_ID": 990000005,
+      "ELEMENT_SET_NO": 1,
+      "REV_AT_EPOCH": 1,
+      "BSTAR": 0.0,
+      "MEAN_MOTION_DOT": 0.0,
+      "MEAN_MOTION_DDOT": 0.0
+    }
+  }
+]

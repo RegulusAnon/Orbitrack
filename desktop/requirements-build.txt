@@ -1,0 +1,4 @@
+# Use an isolated Python venv on Windows x64.
+PySide6==6.10.1
+PyInstaller==6.17.0
+pytest>=8.0,<10.0
