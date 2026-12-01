@@ -28,6 +28,19 @@
 - [Contributing](#contributing)
 - [License and credits](#license-and-credits)
 
+## Editions: Web and Windows desktop
+
+Orbitrack is available in **both editions in this repository**:
+
+| Edition | Directory | Start / install |
+|---|---|---|
+| **Web** | [Repository root](./) | Self-host with `docker compose up --build -d` (see [Quick start](#quick-start-docker)) |
+| **Windows desktop** | [desktop/](desktop/) | Download the compiled Windows artifact from [GitHub Actions](../../actions/workflows/orbitwatch-desktop.yml) or [build the portable EXE](desktop/README.md) |
+
+The Windows desktop edition packages a local **PySide6 + QtWebEngine** app with a bundled 3D globe, SGP4/SDP4 orbital propagation, an offline demonstration catalog, local TLE cache, optional CelesTrak refresh, and manual import. After packaging it requires no local web server. The [desktop README](desktop/README.md) contains five-language documentation, Windows build requirements and instructions. The original web edition remains available and unchanged.
+
+> **Windows binary:** The GitHub Actions build has successfully produced the `OrbitWatchDesktop.exe` artifact; installers and signed builds are not currently provided. For a permanent GitHub Release, create a desktop release tag as documented in the desktop README.
+
 ## Features
 
 - **Interactive 3D globe and 2D map** (CesiumJS): switch between 3D, 2D and Columbus view; day/night shading.
