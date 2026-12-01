@@ -4,7 +4,6 @@
 
 **Open-source, self-hosted, real-time satellite tracker** — 3D globe, 2D map, orbits, ground tracks, pass predictions and a REST API.
 
-[![CI](https://github.com/RegulusAnon/orbitrack/actions/workflows/ci.yml/badge.svg)](https://github.com/RegulusAnon/orbitrack/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB)
 ![Node](https://img.shields.io/badge/node-22-339933)
