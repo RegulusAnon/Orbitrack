@@ -95,28 +95,6 @@ scripts/build.ps1             Windows onefile builder
 docs/                        translations and architecture
 ```
 
-## GitHub: publication, CI and releases
-
-Create a **public GitHub repository**, upload/commit this project, then set its license to MIT (the file is already included). To publish via Git:
-
-```powershell
-git init
-git add .
-git commit -m "Initial OrbitWatch Desktop release"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/orbitwatch-desktop.git
-git push -u origin main
-```
-
-GitHub Actions builds the Windows EXE and makes it available as an Actions artifact after each successful run. For a GitHub Release with binary attached:
-
-```powershell
-git tag v1.0.0
-git push origin v1.0.0
-```
-
-The workflow's tagged `release` job attaches `OrbitWatchDesktop.exe` to **Releases**. Confirm workflows are enabled and the GitHub Actions token has permission to create releases. An EXE is not provided directly by this source ZIP unless a Windows build has actually succeeded.
-
 ## Tests, security, accuracy and limitations
 
 ```powershell
