@@ -1,0 +1,22 @@
+# Orbitrack – run with:  docker compose up -d   then open http://localhost:8080
+services:
+  orbitrack:
+    build: .
+    image: orbitrack:latest
+    container_name: orbitrack
+    restart: unless-stopped
+    ports:
+      - "${ORBITRACK_PORT:-8080}:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # Defaults; override any of them in .env (see .env.example).
+      CELESTRAK_GROUPS: ${CELESTRAK_GROUPS:-stations,visual,gps-ops,galileo,glo-ops,beidou,weather,science,amateur,starlink}
+      TLE_REFRESH_HOURS: ${TLE_REFRESH_HOURS:-12}
+      DEFAULT_GROUPS: ${DEFAULT_GROUPS:-stations,visual}
+    volumes:
+      - orbitrack-data:/data
+
+volumes:
+  orbitrack-data:
