@@ -4,6 +4,6 @@
     "build": "vite build", "check": "node --check src/main.js && node --check src/globe.js && node --check src/propagation.js",
     "dev": "vite"
   },
-  "dependencies": { "satellite.js": "7.0.1", "three": "0.181.0" },
+  "dependencies": { "satellite.js": "6.0.2", "three": "0.181.0" },
   "devDependencies": { "vite": "7.2.2" }
 }
