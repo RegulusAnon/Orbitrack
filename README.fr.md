@@ -4,7 +4,6 @@
 
 **Suivi de satellites en temps réel, open source et auto-hébergeable** — globe 3D, carte 2D, orbites, traces au sol, prédiction des passages et API REST.
 
-[![CI](https://github.com/RegulusAnon/orbitrack/actions/workflows/ci.yml/badge.svg)](https://github.com/RegulusAnon/orbitrack/actions/workflows/ci.yml)
 [![Licence : MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB)
 ![Node](https://img.shields.io/badge/node-22-339933)
